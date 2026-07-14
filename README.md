@@ -6,11 +6,15 @@
 
 A lightweight RAG-powered Q&A app built with **Streamlit** and **Groq's** blazing-fast LLM inference — no OpenAI key required.
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://askmydoc-mpitacuwscfkgeyuts9vyf.streamlit.app/)
+
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)](https://groq.com/)
 [![FAISS](https://img.shields.io/badge/FAISS-4285F4?style=for-the-badge&logo=meta&logoColor=white)](https://github.com/facebookresearch/faiss)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](#license)
+
+### 🚀 [**Try it live →**](https://askmydoc-mpitacuwscfkgeyuts9vyf.streamlit.app/)
 
 </div>
 
@@ -82,6 +86,8 @@ AskMyDoc accepts **both document and image uploads** — pick whichever matches 
 ---
 
 ## ⚙️ Setup
+
+> 💡 **Just want to try it?** Skip local setup entirely — use the [**live demo**](https://askmydoc-mpitacuwscfkgeyuts9vyf.streamlit.app/) instead. You'll just need your own free Groq API key to paste into the sidebar.
 
 ### 1. Clone the repo
 ```bash
